@@ -1,0 +1,71 @@
+{
+ "duration": 25.594,
+ "lines": [
+  {
+   "scene": "A",
+   "text": "What should you do if someone leaves you on read?",
+   "start": 0.3,
+   "end": 2.541
+  },
+  {
+   "scene": "B",
+   "text": "Step one. Stay calm.",
+   "start": 2.821,
+   "end": 4.207
+  },
+  {
+   "scene": "C",
+   "text": "Step two. Make sure the message actually sent.",
+   "start": 4.487,
+   "end": 6.906
+  },
+  {
+   "scene": "C",
+   "text": "It did. They read it at 2:47.",
+   "start": 7.186,
+   "end": 9.373
+  },
+  {
+   "scene": "D",
+   "text": "Step three. Send a casual follow-up.",
+   "start": 9.653,
+   "end": 11.903
+  },
+  {
+   "scene": "E",
+   "text": "Still nothing? Time to go analog.",
+   "start": 12.183,
+   "end": 14.223
+  },
+  {
+   "scene": "E",
+   "text": "Write it on a giant sign.",
+   "start": 14.503,
+   "end": 15.931
+  },
+  {
+   "scene": "F",
+   "text": "Walk it over to their house.",
+   "start": 16.211,
+   "end": 17.756
+  },
+  {
+   "scene": "G",
+   "text": "Stand outside their window, and wait.",
+   "start": 18.036,
+   "end": 19.995
+  },
+  {
+   "scene": "G",
+   "text": "Patience is key.",
+   "start": 20.275,
+   "end": 21.301
+  },
+  {
+   "scene": "H",
+   "text": "Eventually, they'll reply.",
+   "start": 21.581,
+   "end": 23.114
+  }
+ ]
+}
